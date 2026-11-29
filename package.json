@@ -1,0 +1,1 @@
+{"description":"Live crypto market radar powered by the CoinMarketCap API — built for Build with CMC: API Hackathon Round 2","license":"MIT","name":"cmc-live-radar","scripts":{"evidence":"node evidence.mjs","start":"node server.mjs"},"type":"module","version":"1.0.0"}

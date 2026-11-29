@@ -1,0 +1,10 @@
+REQUEST  GET https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest?start=1&limit=5&convert=USD
+HEADER   X-CMC_PRO_API_KEY: <redacted>
+STATUS   0 OK  timestamp=2026-11-29T07:27:18.333Z
+Credits used this call: 1
+
+#1 BTC    $59497.88  24h -0.19%  mcap $1197.0B
+#2 ETH    $1649.94  24h -0.12%  mcap $201.7B
+#3 USDT   $1.00  24h 0.01%  mcap $173.5B
+#4 BNB    $551.80  24h 0.18%  mcap $72.6B
+#5 USDC   $1.00  24h 0.00%  mcap $69.6B
